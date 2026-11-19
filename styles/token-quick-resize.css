@@ -1,0 +1,20 @@
+/* Token Quick Resize — Foundry v13 */
+.token-quick-resize .window-content { padding: 0; }
+.token-quick-resize .tqr-body { padding: 10px; }
+.token-quick-resize .tqr-hint { color: #a9a49c; font-size: 0.86em; margin: 0 0 8px; }
+.token-quick-resize .tqr-grid { display: grid; grid-template-columns: 170px 1fr; gap: 12px; }
+.token-quick-resize label { display: flex; flex-direction: column; gap: 2px; margin: 4px 0; font-size: 0.92em; }
+.token-quick-resize label.tqr-check { flex-direction: row; align-items: center; gap: 6px; }
+.token-quick-resize label output { display: inline; color: #f2c418; font-weight: 700; margin-left: 4px; }
+.token-quick-resize .tqr-row { display: flex; gap: 6px; align-items: center; }
+.token-quick-resize .tqr-row > input { flex: 1; }
+.token-quick-resize .tqr-grow { flex: 1; }
+.token-quick-resize button { width: auto; white-space: nowrap; }
+.token-quick-resize .tqr-presets button { flex: 1; padding: 1px 4px; font-size: 0.85em; }
+.token-quick-resize button.tqr-primary { background: #2f6fd0; color: #fff; border-color: #1a4a90; }
+.token-quick-resize .tqr-foot { margin-top: 10px; }
+.token-quick-resize .tqr-preview { position: relative; width: 170px; height: 200px; background: radial-gradient(#2a3b2a, #141c14); border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #a9a49c; }
+.token-quick-resize .tqr-space { position: absolute; left: 35px; top: 75px; width: 100px; height: 100px; background: rgba(95, 207, 116, 0.75); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.token-quick-resize .tqr-preview img { position: absolute; left: 35px; top: 75px; width: 100px; height: 100px; object-fit: contain; border: none;
+  transform-origin: 50% calc(var(--anchor) * 100%);
+  transform: translateY(calc((0.5 - var(--anchor)) * 100%)) scale(calc(var(--scale) * var(--flip)), var(--scale)); }
