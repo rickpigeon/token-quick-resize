@@ -2,7 +2,7 @@
   "id": "token-quick-resize",
   "title": "Token Quick Resize",
   "description": "<p>Ajuste rápido da imagem do token: escolha um sprite com fundo transparente (estilo Retrograde Minis), mude a escala, a altura dos pés e espelhe a imagem, sem mexer no tamanho do token na grade. Jogadores podem ajustar os próprios tokens. Aplica nos tokens selecionados e, se quiser, no token-protótipo do ator. Funciona em qualquer sistema.</p>",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "authors": [
     {
       "name": "rickpigeon"
@@ -16,12 +16,13 @@
     "scripts/main.mjs"
   ],
   "styles": [
+    "styles/icons.css",
     "styles/token-quick-resize.css"
   ],
   "license": "LICENSE",
   "url": "https://github.com/rickpigeon/token-quick-resize",
   "manifest": "https://github.com/rickpigeon/token-quick-resize/releases/latest/download/module.json",
-  "download": "https://github.com/rickpigeon/token-quick-resize/releases/download/v1.0.0/module.zip",
+  "download": "https://github.com/rickpigeon/token-quick-resize/releases/download/v1.1.0/module.zip",
   "bugs": "https://github.com/rickpigeon/token-quick-resize/issues",
   "readme": "https://github.com/rickpigeon/token-quick-resize/blob/main/README.md",
   "changelog": "https://github.com/rickpigeon/token-quick-resize/blob/main/CHANGELOG.md"

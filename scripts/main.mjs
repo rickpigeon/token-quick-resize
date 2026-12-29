@@ -1,7 +1,3 @@
-/**
- * Token Quick Resize — Foundry VTT v13.
- * Scene-control button + token HUD button that open the quick resize window.
- */
 import { guard, watchUncaught } from "./errors.mjs";
 import { MODULE_ID, MODULE_TITLE, ResizeApp, onRenderTokenHUD } from "./resize-app.mjs";
 
@@ -20,7 +16,7 @@ Hooks.on("getSceneControlButtons", controls => {
   tokens.tools.tqrResize = {
     name: "tqrResize",
     title: `${MODULE_TITLE}: imagem, escala e pés do token`,
-    icon: "fa-solid fa-up-right-and-down-left-from-center",
+    icon: "tqr-ic tqr-ic-scaling",
     order: Object.keys(tokens.tools).length,
     button: true,
     visible: true,
@@ -29,3 +25,4 @@ Hooks.on("getSceneControlButtons", controls => {
 });
 
 Hooks.on("renderTokenHUD", guard(onRenderTokenHUD, "HUD"));
+Hooks.on("controlToken", foundry.utils.debounce(() => ResizeApp.selectionChanged(), 50));
